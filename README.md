@@ -1,7 +1,35 @@
-# Guilherme Alves de Amorim
+<h1 align="center">Olá, eu sou o Guilherme.</h1>
 
-Estudante de Engenharia de Software. Trabalho com backend em Go e Java, e estudo
-sistemas construindo minhas próprias versões de ferramentas conhecidas.
+<p align="center">
+  Estudante de Engenharia de Software. Trabalho com backend em Go e Java, e estudo<br>
+  sistemas construindo minhas próprias versões de ferramentas conhecidas.
+</p>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="50" alt="Go" title="Go" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="Java" title="Java" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="50" alt="C" title="C" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="50" alt="Spring Boot" title="Spring Boot" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="PostgreSQL" title="PostgreSQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="Docker" title="Docker" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="50" alt="GitHub Actions" title="GitHub Actions" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="Git" title="Git" />
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/guilherme-alves-de-amorim-1a54591aa/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" height="28" alt="LinkedIn" />
+  </a>
+</div>
 
 ## Projetos
 
@@ -24,10 +52,12 @@ autocompletar, feito no desafio do CodeCrafters.
 Banco de dados em arquivo, com páginas e B+ tree, feito a partir de um tutorial
 para entender como o SQLite guarda dados.
 
-## Ferramentas
+<br>
 
-Go, Java, C, Spring Boot, PostgreSQL, Docker e GitHub Actions
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/guilherme-alves-de-amorim-1a54591aa/)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilo23/guilo23/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilo23/guilo23/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/guilo23/guilo23/output/pacman-contribution-graph.svg" alt="Pac-Man comendo o gráfico de contribuições">
+  </picture>
+</div>
