@@ -1,17 +1,33 @@
-# 💫 About Me:
-- 👨‍💻 Apaixonado por tecnologia.<br>- 👨‍🎓 Estudante de Engnharia de software <br>- 🎯 Interesse: Java, git, Spring Boot, API , React, Angular, TypeScript, GoogleCloud   e Docker .<br> - 🎮 Gosto de ler, jogar e estudar
+# Guilherme Alves de Amorim
 
+Estudante de Engenharia de Software. Trabalho com backend em Go e Java, e estudo
+sistemas construindo minhas próprias versões de ferramentas conhecidas.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/guilherme-alves-de-amorim-1a54591aa/) 
+## Projetos
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=plastic&logo=angular&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=guilo23&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=guilo23&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**[cobranca-api](https://github.com/guilo23/cobranca-api)** (Go, PostgreSQL)<br>
+Venda, cobrança e entrada de eventos: formulário de compra, Pix e cartão pelo
+PagBank, ingresso em PDF por e-mail e leitura do QR na portaria.
 
----
-[![](https://visitcount.itsvg.in/api?id=guilo23&icon=2&color=0)](https://visitcount.itsvg.in)
+**[Dev_Bank](https://github.com/guilo23/Dev_Bank)** (Java, Spring Boot, PostgreSQL)<br>
+Banco simulado, feito com [Reinan Vieira](https://github.com/reinanmat). Trata
+saques simultâneos, permissão por cliente e parcelas sem perder centavos.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**[chip-8](https://github.com/guilo23/chip-8)** (C, SDL2)<br>
+Emulador de CHIP-8 com vídeo, áudio e teclado.
+
+**[Shell](https://github.com/guilo23/codecrafters-shell-go)** (Go)<br>
+Shell com pipes, redirecionamento, processos em segundo plano, histórico e
+autocompletar, feito no desafio do CodeCrafters.
+
+**[mini-sqlite](https://github.com/guilo23/mini-sqlite)** (C)<br>
+Banco de dados em arquivo, com páginas e B+ tree, feito a partir de um tutorial
+para entender como o SQLite guarda dados.
+
+## Ferramentas
+
+Go, Java, C, Spring Boot, PostgreSQL, Docker e GitHub Actions
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/guilherme-alves-de-amorim-1a54591aa/)
